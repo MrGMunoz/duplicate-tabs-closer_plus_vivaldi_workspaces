@@ -32,3 +32,9 @@ No product code, manifests, permissions, bridge protocol, releases, or local ins
 
 ## DTC-specific boundary
 Fork of Peuj/duplicate-tabs-closer, GPL v3 license file. Research branch based on feature/vivaldi-workspace-scope; never change upstream or master directly. Preserve attribution, existing scopes and protocol 1. The bridge remains read-only. Under VW any missing/ambiguous/invalid workspace information means zero tabs closed, with no broad-scope fallback. Existing VW-BRIDGE diagnostics are the starting point; no extra nativeMessaging permission is proposed for production now. Private/local distribution remains the objective.
+
+## Research closure: supported mechanisms (2026-12-08)
+
+Vivaldi documents custom CSS modifications (https://vivaldi.com/blog/tips/tip-9/), standard extensions (https://help.vivaldi.com/desktop/appearance-customization/extensions/), and manual Workspace actions (https://help.vivaldi.com/desktop/tabs/workspaces/). No supported persistent custom JavaScript loader or public Workspace extension API was identified in the reviewed documentation. This is a bounded research conclusion, not proof of universal absence. Native Messaging is not a pre-UI update hook. Automatic update recovery without an auxiliary maintenance mechanism remains unproven; do not implement unattended rewriting of browser internals or attempts to override Defender. Stop further speculative iterations until a supported API/loader or material new evidence becomes available. No restart requested. The current task is not a required permanent dependency, but there is no validated replacement now.
+
+DTC already has specific fail-closed workspace bridge diagnostics. No product change is justified by this research result alone; preserve existing behavior. Research branch only; no changes to upstream/master or the working feature branch.
